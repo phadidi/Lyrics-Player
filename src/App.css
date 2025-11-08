@@ -1,0 +1,151 @@
+.App {
+  text-align: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.lyrics-player {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.controls {
+  margin: 20px 0;
+}
+
+.controls button {
+  margin: 0 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.search-section {
+  margin: 20px 0;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background: #f9f9f9;
+}
+
+.search-section h3 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.search-inputs {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.search-inputs input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 14px;
+}
+
+.search-inputs button {
+  padding: 8px 15px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.search-inputs button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.search-note {
+  margin: 5px 0 0 0;
+  font-size: 12px;
+  color: #666;
+  font-style: italic;
+}
+
+.song-selector {
+  margin: 10px 0;
+}
+
+.song-selector select {
+  padding: 5px;
+  font-size: 14px;
+  margin-left: 5px;
+}
+
+.loading {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+  margin: 10px 0;
+}
+
+.language-selector {
+  margin: 10px 0;
+}
+
+.language-selector select {
+  padding: 5px;
+  font-size: 14px;
+}
+
+.lyrics-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.lyrics-column {
+  flex: 1;
+  max-width: 400px;
+}
+
+.lyrics-column h3 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.lyric-line {
+  padding: 8px;
+  margin: 2px 0;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.lyric-line.active {
+  background-color: #ffeb3b;
+  font-weight: bold;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 6px;
+  background: #ddd;
+  border-radius: 3px;
+  margin: 10px 0;
+}
+
+.progress {
+  height: 100%;
+  background: #4caf50;
+  border-radius: 3px;
+  transition: width 0.1s;
+}
+
+@media (max-width: 768px) {
+  .search-inputs {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .search-inputs input,
+  .search-inputs button {
+    width: 100%;
+  }
+}
